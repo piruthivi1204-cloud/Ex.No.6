@@ -1,8 +1,10 @@
 # Ex.No.6 – AI-Assisted Programming and Debugging
 
-**Date:** 06-12-2026  
-**Register No.:**212225040299
-**Name:**PIRUTHIVIRAJ G
+Date: 06-12-2026  
+
+Register No.:212225040299
+
+ Name: PIRUTHIVIRAJ G
 
 ## 1. Aim
 
